@@ -36,20 +36,9 @@ This project is a Retrieval-Augmented Generation (RAG) system built with FastAPI
    - Copy `.env.example` to `.env` and fill in your API keys, database URLs, etc.
    - Ensure Redis and MySQL are running and configured.
 
-## Usage
-
-1. **Start the server**:
-   ```bash
-   uvicorn app:app --reload
-   ```
-
-2. **Access the API documentation**:
-   - Open your browser and go to `http://localhost:8000/docs` for interactive Swagger UI.
-
 3. **Example API Usage**:
    - Upload a document: `POST /upload`
    - Query the knowledge base: `POST /rag/chat`
-   - Book an interview: `POST /booking`
 
 ## API Endpoints
 
@@ -59,14 +48,6 @@ This project is a Retrieval-Augmented Generation (RAG) system built with FastAPI
 ### RAG Chat
 - `POST /rag/chat`: Query the knowledge base with RAG.
 - `GET /rag/history/{session_id}`: Retrieve chat history for a session.
-
-### Interview Booking
-- `POST /booking`: Create a new interview booking.
-- `GET /booking/{id}`: Get booking details.
-- `PUT /booking/{id}`: Update a booking.
-- `DELETE /booking/{id}`: Cancel a booking.
-
-For detailed API specifications, refer to the FastAPI documentation at `/docs`.
 
 ## Project Structure
 
